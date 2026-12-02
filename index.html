@@ -219,6 +219,9 @@ h1::after{content:"";display:block;width:48px;height:3px;background:var(--gold);
   var COM = ['Coordinador de viaje', 'Asistencia médica'];
   var T = function (a) { return a.concat(COM); };
   var BUGA = [
+    { t: 'Paseo en Carroza con Ruta del Vino', tag: 'Carroza', ic: 'wheel', im: 'carroza', flyer: 1, ar: '2/1', d: 'Paseo en carroza colonial por Buga combinado con la Ruta del Vino.', facts: FL, meta: CAR },
+    { t: 'Paseo en Carroza con Gastro Sur', tag: 'Nocturno', ic: 'wheel', im: 'nocturno', flyer: 1, ar: 'auto', d: 'Tour nocturno en carroza por Buga, con recorrido por gastro bares y restaurantes de la zona sur.', meta: 'Salidas permanentes desde 2 pasajeros',
+      facts: ['Recorrido colonial', 'Copa de vino o bebida refrescante', 'Gastro bares y restaurantes de la zona sur (el cliente elige en cuál quedarse)'] },
     { t: 'Avistamientos de aves y humedales', tag: 'Naturaleza', ic: 'bird', im: 'cana', flyer: 1, ar: 'auto', d: 'Entre Caña & Madre Viejas: avistamiento de aves y flora, paseo en lancha por el río Cauca y visita al sitio Ramsar.', meta: P4,
       facts: T(['Transporte rural', 'Desayuno y almuerzo típicos', 'Fiambre valluno o mojarra', 'Senderismo', 'Paseo en lancha por el río Cauca', 'Avistamiento de aves y flora', 'Paseo en kayak', 'Visita al sitio Ramsar', 'Guía de aves', 'Recordatorio e hidratación']) },
     { t: 'Tour gastronómico Bugueño', tag: 'Gastronomía', ic: 'fork', im: 'gastro_f', flyer: 1, ar: 'auto', d: 'City tour gastronómico con carroza colonial y guía bilingüe.', meta: P4 + ' · Guía bilingüe',
@@ -229,9 +232,6 @@ h1::after{content:"";display:block;width:48px;height:3px;background:var(--gold);
       facts: T(['Transporte local', 'Pañuelo más grande del mundo', 'Iglesia del Divino Niño', 'Parque de los Leones', 'Faro de Buga', 'Mirador Alto Bonito']) },
     { t: 'Pasadía rural', tag: 'Campo', ic: 'home', im: 'encanto', flyer: 1, ar: 'auto', d: 'Paisaje Encanto: un día de campo con senderismo y baño en el río Guadalajara.', meta: P4,
       facts: T(['Transporte rural', 'Desayuno y almuerzo típicos', 'Senderismo y caminata ecológica', 'Avistamiento de aves y flora', 'Baño en el río Guadalajara', 'Recordatorio']) },
-    { t: 'Paseo en Carroza con Ruta del Vino', tag: 'Carroza', ic: 'wheel', im: 'carroza', flyer: 1, ar: '2/1', d: 'Paseo en carroza colonial por Buga combinado con la Ruta del Vino.', facts: FL, meta: CAR },
-    { t: 'Paseo en Carroza con Gastro Sur', tag: 'Nocturno', ic: 'wheel', im: 'nocturno', flyer: 1, ar: 'auto', d: 'Tour nocturno en carroza por Buga, con recorrido por gastro bares y restaurantes de la zona sur.', meta: 'Salidas permanentes desde 2 pasajeros',
-      facts: ['Recorrido colonial', 'Copa de vino o bebida refrescante', 'Gastro bares y restaurantes de la zona sur (el cliente elige en cuál quedarse)'] },
     { t: 'Walking Tour', tag: 'A pie', ic: 'walk', im: 'walking', flyer: 1, pos: '50% 12%', d: 'Recorrido a pie por las calles coloniales de Buga.',
       facts: ['Visita a 2 museos', 'Degustación de sabores típicos', 'Hidratación', 'Souvenir', 'Coordinador de viaje', 'Asistencia médica'],
       meta: 'Salidas todos los días · Tour en español e inglés' }
